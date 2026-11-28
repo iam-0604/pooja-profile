@@ -1,0 +1,9 @@
+# Runtime output and local credentials
+logs/
+*.log
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.DS_Store
